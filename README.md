@@ -5,7 +5,7 @@ This repository contains the reconstructed Python discrete-event simulation (`ro
 ## Software Requirements
 
 * **Python:** 3.8 or newer (tested on Python 3.10+)
-* **Dependencies:** Python standard library only (`heapq`, `math`, `random`, `collections.deque`) — no `pip install` or external packages required.
+* **Dependencies:** Python standard library only (`heapq`, `math`, `random`, `collections.deque`) .
 
 ## Run Instructions
 
@@ -15,10 +15,6 @@ This repository contains the reconstructed Python discrete-event simulation (`ro
 ```bash
 python3 route1_des_simulation.py
 ```
-
-The script completes in roughly 1–2 seconds and prints:
-* **Section 5 Reference Scenario:** Mean waiting time with approximate 95% CI, time-average queue length, percentage missing the first bus, mean additional and total departures, queue length at 10:00, and paired difference 95% CIs (`P1 - P0`, `P2 - P0`, `P2 - P1`).
-* **Section 6 Sensitivity Analysis:** Side-by-side table comparing the report figures against the live Python output across all 11 scenarios.
 
 ## Seeds and Random Number Generation
 
