@@ -67,7 +67,7 @@ Total expected arrivals: **710** over 07:55–10:00 (~**683.3** in the measured 
   * At most **4** extra buses during the study period (`<= 10:00`)
   * Minimum **4-minute** separation from regular departures (shifted forward if needed)
 
-### Sensitivity Scenarios (Section 6)
+### Sensitivity Scenarios
 
 Each scenario modifies one parameter from the reference configuration while reusing seeds `3410–3509`:
 
@@ -81,7 +81,7 @@ Each scenario modifies one parameter from the reference configuration while reus
 | P2 trigger 60 / 100 passengers | `trigger = 60` / `100` |
 | P2 response time 10 min | `lead_time = 10.0` |
 
-## Expected Reference Output (Section 5)
+## Expected Reference Output
 
 | Metric | P0 | P1 | P2 |
 | :--- | :--- | :--- | :--- |
